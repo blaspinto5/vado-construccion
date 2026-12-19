@@ -1,0 +1,5 @@
+build/
+pruebas
+pruebas.exe
+*.save
+!example.save
