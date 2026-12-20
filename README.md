@@ -1,5 +1,7 @@
 # VADO · Construcción voxel 0.1
 
+[Impacto · Cuerpos, obra y custodia](IMPACTO.md) · Incluye el ejercicio de doce troncos, los límites del prototipo y el diseño de rotura por contacto.
+
 [Azahar · Obras reversibles y restauración](AZAHAR.md) · Ejemplo C++20 que recupera el estado previo de una parcela, criterios de integración con NPC y tratamiento de conflictos. El adaptador 3D sigue en diseño.
 
 [Contrato de edición y evolución](ESPECIFICACION.md) · Formato BUILD, límites, soporte, restauración, pruebas reproducibles y métricas propuestas.
