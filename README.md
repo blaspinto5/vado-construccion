@@ -1,5 +1,7 @@
 # VADO · Construcción voxel 0.1
 
+[Azahar · Obras reversibles y restauración](AZAHAR.md) · Ejemplo C++20 que recupera el estado previo de una parcela, criterios de integración con NPC y tratamiento de conflictos. El adaptador 3D sigue en diseño.
+
 [Contrato de edición y evolución](ESPECIFICACION.md) · Formato BUILD, límites, soporte, restauración, pruebas reproducibles y métricas propuestas.
 
 Prototipo de lógica local C++20 para integrar en el motor. Sin SDL, GPU ni red. La prueba construye dos paredes de 3 × 3, gira una, excava el suelo y restaura las 19 ediciones de example.save.
